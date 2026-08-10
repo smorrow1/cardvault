@@ -4,10 +4,11 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>CardVault — Datenschutzerklärung</title>
+<meta name="description" content="Datenschutzerklärung der App CardVault: welche Daten verarbeitet werden, auf welcher Rechtsgrundlage, von wem und wie lange." />
 <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
 <link rel="alternate icon" href="../favicon.ico" sizes="32x32" />
 <link rel="apple-touch-icon" href="../apple-touch-icon.png" />
-<link rel="stylesheet" href="../assets.css?v=brand-de-20260720" />
+<link rel="stylesheet" href="../assets.css?v=brand-de-20260810" />
 </head>
 <body>
 <header class="site-header">
@@ -17,52 +18,162 @@
   </a>
 </header>
 <h1>Datenschutzerklärung</h1>
-<p class="muted">CardVault · Stand: Juli 2026</p>
+<p class="muted">CardVault · Stand: 10. August 2026</p>
 
-<p>Diese App („CardVault") hilft beim Erfassen und Verwalten einer Sammelkarten-Sammlung.
-Diese Erklärung beschreibt, welche Daten verarbeitet werden und wie.</p>
+<p>Diese Erklärung informiert dich nach Art.&nbsp;13 und 14 DSGVO darüber, welche personenbezogenen
+Daten die App „CardVault" verarbeitet, zu welchem Zweck, auf welcher Rechtsgrundlage, wer sie
+erhält und wie lange sie gespeichert werden.</p>
 
-<h2>Verantwortlicher</h2>
-<p>Sönke Morrow · <a href="mailto:support@cardvault-app.de">support@cardvault-app.de</a></p>
+<h2>1. Verantwortlicher</h2>
+<p>
+Sönke Morrow<br />
+c/o MDC#1264<br />
+Welserstraße 3<br />
+87463 Dietmannsried<br />
+Deutschland<br />
+E-Mail: <a href="mailto:support@cardvault-app.de">support@cardvault-app.de</a>
+</p>
+<p class="muted">Ein Datenschutzbeauftragter ist nicht bestellt; die gesetzlichen Voraussetzungen
+nach Art.&nbsp;37 DSGVO / § 38 BDSG liegen nicht vor.</p>
 
-<h2>Welche Daten verarbeitet werden</h2>
+<h2>2. Grundprinzip: deine Sammlung bleibt auf dem Gerät</h2>
+<p>Deine Kartensammlung, deine Kartenfotos, deine Beobachtungsliste und deine Erfolge werden
+<strong>lokal auf deinem iPhone</strong> gespeichert und nicht an uns übertragen. Wir betreiben
+keine Cloud-Synchronisierung deiner Sammlung. Was unseren Server erreicht, steht vollständig in
+der Tabelle unter Punkt&nbsp;3.</p>
+
+<h2>3. Verarbeitungen im Einzelnen</h2>
+<div class="tablewrap">
+<table class="dtable">
+<thead>
+<tr><th>Zweck</th><th>Daten</th><th>Rechtsgrundlage</th><th>Empfänger</th><th>Speicherdauer</th></tr>
+</thead>
+<tbody>
+<tr>
+  <td>Konto anlegen und anmelden</td>
+  <td>E-Mail-Adresse, verschlüsseltes Passwort, Nutzer-ID, Zeitpunkt der Registrierung. Bei „Mit&nbsp;Apple anmelden": die von Apple übermittelte (ggf. anonymisierte Weiterleitungs-)Adresse und optional dein Vorname.</td>
+  <td>Art.&nbsp;6&nbsp;Abs.&nbsp;1&nbsp;lit.&nbsp;b DSGVO (Vertragserfüllung)</td>
+  <td>Supabase (EU)</td>
+  <td>Bis zur Löschung des Kontos</td>
+</tr>
+<tr>
+  <td>Karten-Erkennung („Scannen")</td>
+  <td>Das aufgenommene Kartenfoto, auf max. 1024&nbsp;px verkleinert</td>
+  <td>Art.&nbsp;6&nbsp;Abs.&nbsp;1&nbsp;lit.&nbsp;b DSGVO (Vertragserfüllung)</td>
+  <td>Anthropic PBC (USA)</td>
+  <td>Wird von uns <strong>nicht gespeichert</strong> — das Bild wird zur Erkennung durchgereicht und danach verworfen. Zur Speicherung bei Anthropic siehe Punkt&nbsp;5.</td>
+</tr>
+<tr>
+  <td>Wöchentliches Scan-Kontingent, Missbrauchs- und Kostenkontrolle</td>
+  <td>Nutzer-ID, Zeitstempel, Erfolg/Fehler des Scans, Modellname, Token-Anzahl und -Kosten, erkannter Kartenname und -nummer</td>
+  <td>Art.&nbsp;6&nbsp;Abs.&nbsp;1&nbsp;lit.&nbsp;b DSGVO sowie Art.&nbsp;6&nbsp;Abs.&nbsp;1&nbsp;lit.&nbsp;f DSGVO (berechtigtes Interesse an der Durchsetzung des Kontingents und der Abwehr von Missbrauch)</td>
+  <td>Supabase (EU)</td>
+  <td>12 Monate, danach automatische Löschung; bei Kontolöschung sofort</td>
+</tr>
+<tr>
+  <td>CardVault Pro: Abo-Status prüfen</td>
+  <td>Nutzer-ID, Abo-Status, Ablaufdatum, anonyme RevenueCat-Kennung</td>
+  <td>Art.&nbsp;6&nbsp;Abs.&nbsp;1&nbsp;lit.&nbsp;b DSGVO (Vertragserfüllung)</td>
+  <td>RevenueCat (USA), Apple</td>
+  <td>Bis zur Löschung des Kontos</td>
+</tr>
+<tr>
+  <td>CardVault Pro: Preis-Verlauf und Beobachtungsliste</td>
+  <td>Karten-IDs (z.&nbsp;B. <code>base1-4</code>) — <em>ohne</em> Bezug zu deinem Konto. Die abgerufenen Marktpreise werden anonym pro Karte gespeichert und von allen Pro-Mitgliedern gemeinsam genutzt.</td>
+  <td>Art.&nbsp;6&nbsp;Abs.&nbsp;1&nbsp;lit.&nbsp;b DSGVO (Vertragserfüllung)</td>
+  <td>Supabase (EU), TCGdex</td>
+  <td>Preisreihen dauerhaft (anonym, kein Personenbezug); deine Beobachtungsliste bleibt lokal</td>
+</tr>
+<tr>
+  <td>Konto-E-Mails (Bestätigung, Passwort zurücksetzen)</td>
+  <td>E-Mail-Adresse, Zeitpunkt des Versands</td>
+  <td>Art.&nbsp;6&nbsp;Abs.&nbsp;1&nbsp;lit.&nbsp;b DSGVO (Vertragserfüllung)</td>
+  <td>Resend (EU-Region)</td>
+  <td>Versandprotokoll max. 30&nbsp;Tage beim Dienstleister</td>
+</tr>
+<tr>
+  <td>„Mit Apple anmelden" bei Kontolöschung widerrufen</td>
+  <td>Apple-Refresh-Token (nur serverseitig, für dich und für uns nicht auslesbar)</td>
+  <td>Art.&nbsp;6&nbsp;Abs.&nbsp;1&nbsp;lit.&nbsp;c DSGVO (rechtliche Verpflichtung aus Apples Vorgaben) i.&nbsp;V.&nbsp;m. lit.&nbsp;b</td>
+  <td>Supabase (EU), Apple</td>
+  <td>Bis zur Löschung des Kontos</td>
+</tr>
+<tr>
+  <td>Kartendaten und Kartenbilder abrufen</td>
+  <td>Nur die angefragte Karten- oder Set-ID. Es werden <strong>keine</strong> personenbezogenen Daten übermittelt.</td>
+  <td>Art.&nbsp;6&nbsp;Abs.&nbsp;1&nbsp;lit.&nbsp;b DSGVO</td>
+  <td>TCGdex</td>
+  <td>Antworten werden nur lokal auf dem Gerät zwischengespeichert</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+<h2>4. Automatisierte Karten-Erkennung (KI)</h2>
+<p>Die Karten-Erkennung nutzt ein KI-Modell (Claude von Anthropic). Dein Foto wird dafür einmalig
+an Anthropic übertragen und dort ausgewertet; zurück kommen der erkannte Kartenname, die
+Kartennummer, der Set-Name und ein Sicherheitswert. Das Ergebnis ist ein
+<strong>Vorschlag, keine gesicherte Feststellung</strong> — die App zeigt dir das Ergebnis vor dem
+Speichern an, weist auf geringe Sicherheit hin und lässt dich jederzeit korrigieren oder manuell
+suchen.</p>
+<p>Es findet <strong>keine automatisierte Entscheidung im Sinne des Art.&nbsp;22 DSGVO</strong> statt:
+die Erkennung hat keine rechtliche Wirkung und beeinträchtigt dich nicht in ähnlicher Weise
+erheblich. Es findet kein Profiling statt.</p>
+
+<h2>5. Übermittlung in die USA</h2>
+<p>Zwei Empfänger sitzen in den USA: <strong>Anthropic PBC</strong> (Karten-Erkennung) und
+<strong>RevenueCat, Inc.</strong> (Abo-Status). Die Übermittlung erfolgt auf Grundlage der von der
+EU-Kommission erlassenen <strong>Standardvertragsklauseln</strong> nach Art.&nbsp;46&nbsp;Abs.&nbsp;2
+lit.&nbsp;c DSGVO (Durchführungsbeschluss (EU) 2021/914, Modul&nbsp;2 Verantwortlicher&nbsp;→&nbsp;Auftragsverarbeiter),
+die Bestandteil der jeweiligen Auftragsverarbeitungsverträge sind.</p>
+<p>Anthropic verwendet über die API übermittelte Inhalte vertraglich <strong>nicht zum Training
+von Modellen</strong>. Trotz dieser Garantien lässt sich ein Zugriff US-amerikanischer Behörden auf
+Daten in den USA nicht vollständig ausschließen. Wenn du das vermeiden möchtest, nutze statt des
+Scans die <strong>manuelle Kartensuche</strong> in der App — dabei wird kein Foto übertragen.</p>
+
+<h2>6. Kamera und Fotos</h2>
+<p>Der Kamerazugriff dient ausschließlich dem Scannen von Karten und findet nur statt, während der
+Scanner geöffnet ist. Es gibt keinen Hintergrundzugriff und keine Aufzeichnung von Video oder Ton.
+CardVault fordert <strong>keinen Zugriff auf deine Fotomediathek</strong> an. Aufgenommene
+Kartenfotos werden ausschließlich im privaten App-Verzeichnis auf deinem Gerät abgelegt und beim
+Löschen der Karte mitgelöscht.</p>
+
+<h2>7. Kein Tracking, keine Werbung</h2>
+<p>CardVault enthält keine Werbung, kein Analyse-SDK und kein geräteübergreifendes Tracking. Es
+wird nicht um Tracking-Erlaubnis (App Tracking Transparency) gebeten, weil nicht getrackt wird.
+Daten werden nicht verkauft.</p>
+
+<h2>8. Auftragsverarbeitung</h2>
+<p>Mit Supabase, Anthropic, RevenueCat und Resend bestehen Verträge zur Auftragsverarbeitung nach
+Art.&nbsp;28 DSGVO. Diese Dienstleister verarbeiten die Daten ausschließlich nach unserer Weisung.</p>
+
+<h2>9. Deine Rechte</h2>
+<p>Du hast das Recht auf Auskunft (Art.&nbsp;15), Berichtigung (Art.&nbsp;16), Löschung
+(Art.&nbsp;17), Einschränkung der Verarbeitung (Art.&nbsp;18), Datenübertragbarkeit
+(Art.&nbsp;20) und Widerspruch gegen Verarbeitungen auf Grundlage berechtigter Interessen
+(Art.&nbsp;21 DSGVO).</p>
 <ul>
-  <li><strong>Konto:</strong> E-Mail-Adresse (für Anmeldung und Synchronisierung des Scan-Kontingents). Gespeichert bei Supabase (EU-Region). Bei <em>„Mit Apple anmelden"</em> erhalten wir die von Apple bereitgestellte E-Mail-Adresse — auf Wunsch eine anonymisierte Weiterleitungsadresse („E-Mail-Adresse verbergen").</li>
-  <li><strong>Karten-Fotos:</strong> Beim Scannen wird das aufgenommene Foto zur Erkennung an die Anthropic-API (Claude) gesendet. Es wird <em>nicht</em> dauerhaft von uns gespeichert.</li>
-  <li><strong>Sammlung:</strong> Deine erfasste Kartensammlung wird primär lokal auf dem Gerät gespeichert.</li>
-  <li><strong>Scan-Protokoll:</strong> Zeitpunkt und Anzahl der Scans (zur Durchsetzung des wöchentlichen Kontingents).</li>
-  <li><strong>Preis-Daten (nur CardVault Pro):</strong> Für Preis-Verlauf, Beobachtungsliste und Preisänderungs-Übersicht übermittelt die App Karten-IDs (nicht deine Sammlung selbst) an unseren Server. Marktpreise werden dort anonym pro Karte gespeichert — ohne Bezug zu deinem Konto. Deine Beobachtungsliste bleibt lokal auf dem Gerät.</li>
-  <li><strong>Abo-Status (nur CardVault Pro):</strong> Der Kauf läuft über dein Apple-ID-Konto; RevenueCat verarbeitet für uns den Abostatus. Zahlungsdaten (z.&nbsp;B. Kreditkartennummern) erhalten wir zu keinem Zeitpunkt.</li>
-  <li><strong>System-E-Mails:</strong> Bestätigungs- und Passwort-Zurücksetzen-E-Mails werden über den Dienst Resend versendet (Verarbeitung der E-Mail-Adresse zum Versandzeitpunkt).</li>
+  <li><strong>Auskunft und Übertragbarkeit:</strong> in der App unter <em>Profil → Daten exportieren</em>, oder per E-Mail an uns.</li>
+  <li><strong>Löschung:</strong> in der App unter <em>Profil → Konto löschen</em>. Das löscht dein Konto, dein Scan-Protokoll, deinen Abo-Datensatz und deine lokal gespeicherte Sammlung. Anonyme Marktpreis-Reihen bleiben bestehen, da sie keinen Personenbezug haben.</li>
 </ul>
+<p>Du hast außerdem das Recht, dich bei einer Datenschutz-Aufsichtsbehörde zu beschweren
+(Art.&nbsp;77 DSGVO). Zuständig ist z.&nbsp;B. das Bayerische Landesamt für Datenschutzaufsicht,
+Promenade 18, 91522 Ansbach.</p>
 
-<h2>Kamera</h2>
-<p>Der Kamerazugriff dient ausschließlich dem Scannen von Karten. Es findet kein Hintergrundzugriff statt.</p>
+<h2>10. Erforderlichkeit der Daten</h2>
+<p>Die Angabe einer E-Mail-Adresse ist für die Erstellung eines Kontos erforderlich; ohne Konto
+kann die Scan-Funktion nicht genutzt werden, weil das wöchentliche Kontingent sonst nicht
+zugeordnet werden kann. Es besteht keine gesetzliche Pflicht zur Bereitstellung dieser Daten.</p>
 
-<h2>Weitergabe an Dritte</h2>
-<ul>
-  <li><strong>Anthropic</strong> (Bildverarbeitung zur Karten-Erkennung)</li>
-  <li><strong>Supabase</strong> (Konto, Scan-Protokoll, Hosting)</li>
-  <li><strong>TCGdex</strong> (Abruf öffentlicher Kartendaten und -bilder; es werden keine personenbezogenen Daten übermittelt)</li>
-  <li><strong>Apple</strong> („Mit Apple anmelden" sowie Abrechnung von CardVault Pro über den App&nbsp;Store)</li>
-  <li><strong>RevenueCat</strong> (Verwaltung des Abo-Status von CardVault Pro)</li>
-  <li><strong>Resend</strong> (Versand von Konto-E-Mails, z.&nbsp;B. Bestätigung und Passwort-Zurücksetzen)</li>
-</ul>
-<p>Es findet kein Verkauf von Daten und kein Werbe-Tracking statt.</p>
+<h2>11. Kinder</h2>
+<p>CardVault richtet sich an Sammlerinnen und Sammler jeden Alters, wird aber nicht gezielt an
+Kinder vermarktet und enthält keine Werbung. Ist der Nutzer jünger als 16&nbsp;Jahre, sollte das
+Konto durch einen Erziehungsberechtigten eingerichtet werden (Art.&nbsp;8 DSGVO).</p>
 
-<h2>Deine Rechte (DSGVO)</h2>
-<p>Du kannst jederzeit Auskunft, Berichtigung, Löschung und Datenübertragbarkeit verlangen.
-In der App: <em>Profil → Daten exportieren</em> sowie <em>Profil → Konto löschen</em> (löscht Konto und serverseitige Daten).
-Alternativ per E-Mail an die oben genannte Adresse.</p>
+<h2>12. Änderungen</h2>
+<p>Diese Erklärung kann angepasst werden, wenn sich die Verarbeitung ändert. Die jeweils aktuelle
+Fassung ist in der App unter <em>Profil → Rechtliches</em> verlinkt.</p>
 
-<h2>Kinder</h2>
-<p>CardVault richtet sich an Familien. Es werden keine Tracking- oder Werbedaten erhoben.
-Die Einrichtung eines Kontos sollte durch einen Erwachsenen bzw. Erziehungsberechtigten erfolgen,
-wenn der Sammler jünger als 16 Jahre ist (Art. 8 DSGVO).</p>
-
-<h2>Änderungen</h2>
-<p>Diese Erklärung kann aktualisiert werden. Die jeweils aktuelle Version ist in der App verlinkt.</p>
-
-<footer><a href="../support.html">Support</a> · <a href="terms.html">Nutzungsbedingungen</a></footer>
+<footer><a href="../support.html">Support</a> · <a href="terms.html">Nutzungsbedingungen</a> · <a href="impressum.html">Impressum</a></footer>
 </body>
 </html>
