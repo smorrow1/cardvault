@@ -1,10 +1,8 @@
 /* CardVault — shared page styling */
 :root {
-  --brand: #22C55E; --brand-d: #15803D; --gold: #E9BE50;
-  --text: #F5F7F2; --muted: #9CAF9F; --bg: #0D1F17; --surface: #16291F; --border: rgba(210,255,225,.14);
-}
-@media (prefers-color-scheme: dark) {
-  :root { --text: #F5F7F2; --muted: #9CAF9F; --bg: #0D1F17; --surface: #16291F; --border: rgba(210,255,225,.14); }
+  /* Same values as lib/theme.ts in the app. */
+  --link: #4ADE80; --gold: #E9BE50;
+  --text: #F6F4EE; --muted: #9BA19C; --bg: #111312; --surface: #1B1E1C; --border: rgba(255,255,255,.10);
 }
 * { box-sizing: border-box; }
 body {
@@ -14,12 +12,12 @@ body {
 }
 h1 { color: var(--text); }
 h2 { margin-top: 28px; }
-a { color: var(--brand-d); }
+a { color: var(--link); }
 .muted { color: var(--muted); font-size: 14px; }
-.card { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 16px 20px; margin: 12px 0; }
+.card { background: var(--surface); border: 1px solid var(--border); border-radius: 20px; padding: 16px 20px; margin: 12px 0; }
 footer { margin-top: 40px; padding-top: 16px; border-top: 1px solid var(--border); font-size: 14px; color: var(--muted); }
 footer a { color: var(--muted); }
-.tablewrap { overflow-x: auto; margin: 16px 0; border: 1px solid var(--border); border-radius: 12px; }
+.tablewrap { overflow-x: auto; margin: 16px 0; border: 1px solid var(--border); border-radius: 20px; }
 table.dtable { border-collapse: collapse; width: 100%; min-width: 640px; font-size: 14px; }
 table.dtable th { text-align: left; padding: 10px 12px; background: var(--surface); border-bottom: 1px solid var(--border); font-size: 12px; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); }
 table.dtable td { padding: 10px 12px; border-bottom: 1px solid var(--border); vertical-align: top; }
@@ -30,7 +28,7 @@ table.dtable tbody tr:last-child td { border-bottom: 0; }
 .brand-lockup__copy { display: grid; gap: 7px; }
 .brand-lockup__name { display: flex; font-family: Outfit, -apple-system, system-ui, sans-serif; font-size: 40px; font-weight: 800; letter-spacing: -2.4px; }
 .brand-lockup__card { color: var(--text); }
-.brand-lockup__vault { color: var(--brand); }
+.brand-lockup__vault { color: var(--text); }
 .brand-lockup__claim { color: var(--gold); font-size: 13px; font-weight: 700; letter-spacing: .1px; }
 @media (max-width: 480px) {
   .site-header .brand-lockup__mark { width: 60px; height: 60px; }
